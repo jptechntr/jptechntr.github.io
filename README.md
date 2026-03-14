@@ -1,1 +1,0 @@
-# jptechntr.github.io
